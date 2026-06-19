@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idle: Rios limpos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jaini+Purva&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="river">
+        <br><br><br>
+        <div class="score" id="trashPerSecond" title="Trash Per Second"><p>TPS: 0</p></div>
+        <div class="score" id="displayQuant"><p>You Have: 0</p></div>
+        <div id="river">
+            <!-- Lixos caem aqui -->
+        </div>
+    </div>
+    <div class="clikerupgrades">
+        <div class="store">Store</div>
+        <div class="scroll-container">
+        <table class="upgrades">
+            <tr>
+                <th style="padding-left: 50px;"><div class="tooltip"><button type="button" id="upgradeClikerFirst" class="upgrades" title="Descrição do upgrade"><img src="img/upgrade1.png" alt=""><span class="tooltiptext">2X Trash removed Per click (Price:10)</span></div></button></th>
+                <th><div class="tooltip"><button type="button" id="upgradeClikerSecond" class="upgrades"><img src="img/upgrade2.png" alt=""><span class="tooltiptext">2X Trash removed Per click (Price:20)</span></div></button></th>
+                <th><div class="tooltip"><button type="button" id="upgradeAutoClikerFirst" class="upgrades"><img src="img/upgrade3.png" alt=""><span class="tooltiptext">2X TPS on Fishing Man (Price:10)</span></div></button></th>
+                <th style="padding-right: 50px;"><div class="tooltip"><button type="button" id="upgradeAutoClikerSecond" class="upgrades"><img src="img/upgrade4.png" alt=""><span class="tooltiptext">2X TPS on Sir.QuacksALot (Price:10)</span></div></button></th>
+            </tr>
+        </table>
+        </div>
+    </div>
+    <div class="autoclikers">
+        <table style="position: relative;left: 5%;height: 100%;width: 90%;">
+            <tr class="tab-row active">
+                <td style="width: 50%;cursor: pointer;" id="autoColectFirst" title="Buy Fishing Man"><h1 style="position: relative;font-family: 'Jersey 10';font-size:50px;top:0px;left: 15px;">Fishing Man</h1>
+                    <div class="priceAutocliker" style="font-family: 'Jersey 10';font-size:50px;color: #43A6B1; -webkit-text-stroke: 1px #2E1145;left: 50px;top: 150px;">Price:<br><span style="position: relative;font-family: 'Jersey 10';color: #FF0066;text-shadow:-2px 0 black;font-size:70px;top:-27px">10</span></div> 
+                    <div class="qauntAutocliker" style="left: -110px;top: 120px;font-family: 'Jersey 10';opacity: 0.5;text-shadow: 0px 4px 4px #00000040;">0</div>
+                    <img src="img/fishingman.png" alt="" style="position: relative;right: -42px; top:-25px;">
+                    <p style="position: relative; color: #2b2012b2; opacity: 0.9; top: -70px; font-family: 'Jaini Purva'; font-size: 15px; line-height: 100%; letter-spacing: 0%;left: -20px;text-shadow: 0px 4px 4px #00000040;">He’s fishing. You’re<br>winning. Fair deal!</p>
+                </td>
+                <td style="width: 50%;cursor: pointer;" id="autoColectSecond" title="Buy Sir.QuacksALot"><h1 style="position: relative;font-family: 'Jersey 10';font-size:50px;top: -5px;left: -15px;">Sir.QuacksALot</h1>
+                    <div class="priceAutocliker" style="font-family: 'Jersey 10';font-size:50px;color: #43A6B1; -webkit-text-stroke: 1px #2E1145;right: -290px;top: 150px;">Price:<br><span style="position: relative;font-family: 'Jersey 10';color: #FF0066;text-shadow:-2px 0 black;font-size:70px;top:-27px">20</span></div> 
+                    <div class="qauntAutocliker" style="left: 230px;top: 110px;font-family: 'Jersey 10';opacity: 0.5;text-shadow: 0px 4px 4px #00000040;">0</div>
+                    <img src="img/quack.png" alt="" style="position: relative;left: -73px; top:0px;transform: scaleX(-1);width: 140px;">
+                    <p style="position: relative; color: #2b2012b2; opacity: 0.9; top: -60px; font-family: 'Jaini Purva'; font-size: 15px; line-height: 100%; letter-spacing: 0%;left: -20px;text-shadow: 0px 4px 4px #00000040;left: 20px;">Talks trash. <br>Cleans trash.</p>
+                </td>
+            </tr>
+            <tr class="tab-row">
+                <td style="width: 50%;cursor: pointer; " id="autoColectThird" title="Buy Trashbot"><h1 style="position: relative;font-family: 'Jersey 10';font-size:50px;top:-20px;left: 15px;">Trashbot</h1>
+                    <div class="priceAutocliker" style="font-family: 'Jersey 10';font-size:50px;color: #43A6B1; -webkit-text-stroke: 1px #2E1145;left: 50px;top: 100px;">Price:<br><span style="position: relative;font-family: 'Jersey 10';color: #FF0066;text-shadow:-2px 0 black;font-size:70px;top:-27px">30</span></div> 
+                    <div class="qauntAutocliker" style="left: -110px;top: 120px;font-family: 'Jersey 10';opacity: 0.5;text-shadow: 0px 4px 4px #00000040;">0</div>
+                    <img src="img/robo.png" alt="" style="position: relative;right: -65px; top:25px;width: 150px;">
+                    <p style="position: relative; color: #2b2012b2; opacity: 0.9; top: -40px; font-family: 'Jaini Purva'; font-size: 15px; line-height: 100%; letter-spacing: 0%;left: -50px;text-shadow: 0px 4px 4px #00000040;">Trash detected.<br> Trash annihilated.</p>
+                </td>
+                <td style="width: 50%;cursor: pointer;" id="autoColectFourth" title="Buy Captain Clean"><h1 style="position: relative;font-family: 'Jersey 10';font-size:50px;top: -5px;left: -15px;">Captain Clean</h1>
+                <div class="priceAutocliker" style="font-family: 'Jersey 10';font-size:50px;color: #43A6B1; -webkit-text-stroke: 1px #2E1145;right: -290px;top: 150px;">Price:<br><span style="position: relative;font-family: 'Jersey 10';color: #FF0066;text-shadow:-2px 0 black;font-size:70px;top:-27px">40</span></div> 
+                    <div class="qauntAutocliker" style="left: 100px;top: 90px;font-family: 'Jersey 10';opacity: 0.5;text-shadow: 0px 4px 4px #00000040;">0</div>
+                    <img src="img/captain.png" alt="" style="position: relative;left: -80px; top:5px;width: 120px;">
+                    <p style="position: relative; color: #2b2012b2; opacity: 0.9; top: -60px; font-family: 'Jaini Purva'; font-size: 15px; line-height: 100%; letter-spacing: 0%;text-shadow: 0px 4px 4px #00000040;left: 30px;">Not an actual captain.<br> But don't tell him that.</p>
+                </td>
+            </tr>
+            <tr class="tab-row">
+                <td style="width: 50%;cursor: pointer;" id="autoColectFifth" title="Buy Wizardo"><h1 style="position: relative;font-family: 'Jersey 10';font-size:50px;top:0px;left: 15px;">Wizardo</h1>
+                    <div class="priceAutocliker" style="font-family: 'Jersey 10';font-size:50px;color: #43A6B1; -webkit-text-stroke: 1px #2E1145;left: 50px;top: 150px;">Price:<br><span style="position: relative;font-family: 'Jersey 10';color: #FF0066;text-shadow:-2px 0 black;font-size:70px;top:-27px">50</span></div> 
+                    <div class="qauntAutocliker" style="left: -50px;top: 80px;font-family: 'Jersey 10';opacity: 0.5;text-shadow: 0px 4px 4px #00000040;">0</div>
+                    <img src="img/mage.png" alt="" style="position: relative;right: -72px; top:-15px;width: 200px;">
+                    <p style="position: relative; color: #2b2012b2; opacity: 0.9; top: -130px; font-family: 'Jaini Purva'; font-size: 15px; line-height: 100%; letter-spacing: 0%;left: -40px;text-shadow: 0px 4px 4px #00000040;">Casts 'Cleanus Maximus'.<br> Sometimes backfires.</p>
+                </td>
+                <td style="width: 50%;"></td>
+            </tr>
+        </table>
+
+        <div class="tab-buttons" style="position: absolute; top: 450px;left: 35%;">
+            <button onclick="prevTab()" style="background-color: transparent;border: 0;"><img src="img/arrow.png" alt="" style="width: 40px;transform: rotate(-90deg);"></button>
+            <button onclick="nextTab()" style="background-color: transparent;border: 0;"><img src="img/arrow.png" alt="" style="width: 40px;transform: rotate(90deg);"></button>
+        </div>
+    </div>
+    
+    <script src="upgrades.js"></script>
+    <script src="builder.js"></script>
+</body>
+</html>
